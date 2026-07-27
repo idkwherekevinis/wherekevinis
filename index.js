@@ -23,7 +23,9 @@ emphasisElement.addEventListener("mouseleave", () => {
 
 function trick() {
   count += 1;
-  flavor_text.innerText = flavor_text_potentials[count];
+  if (count !== 5) {
+    flavor_text.innerText = flavor_text_potentials[count];
+  }
   if (count === 5) {
     window.location.href = "/whaaaat/";
   }
