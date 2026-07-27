@@ -6,6 +6,7 @@
     <title>where?</title>
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico" />
+    <script src="index.js" defer></script>
   </head>
   <body>
     <div id="top-navigation">
@@ -13,15 +14,15 @@
 
       <!-- maybe add <nav> and add :hover in css -->
       <div id="nav-buttons">
-        <a href="/whaaaat/" class="header-btn"> hello </a>
-        <a href="/whaaaat/" class="header-btn"> bello </a>
-        <a href="/whaaaat/" class="header-btn"> banana </a>
+        <a class="header-btn" onclick="trick()"> hello </a>
+        <a class="header-btn" onclick="trick()"> bello </a>
+        <a class="header-btn" onclick="trick()"> banana </a>
       </div>
     </div>
 
     <div id="content">
-      <h1>Why are <span class="underline">YOU</span> here rn?</h1>
-      <p>I see you</p>
+      <h1>Why are <span class="underline" id="emphasis">YOU</span> here rn?</h1>
+      <p id="youre_seen">I see you</p>
       <img
         src="assets/img/luffy-punch.gif"
         alt="gif of luffy punching a celestial dragon"
