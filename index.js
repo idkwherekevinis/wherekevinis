@@ -21,12 +21,12 @@ emphasisElement.addEventListener("mouseleave", () => {
   emphasisElement.style.borderColor = "white";
 });
 
-function trick() {
+function trick(destination = "/whaaaat/") {
   count += 1;
   if (count !== 5) {
     flavor_text.innerText = flavor_text_potentials[count];
   }
   if (count === 5) {
-    window.location.href = "/whaaaat/";
+    window.location.href = destination;
   }
 }

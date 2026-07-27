@@ -8,19 +8,17 @@
     <link rel="icon" type="image/x-icon" href="/assets/img/favicon.ico" />
     <script src="index.js" defer></script>
   </head>
-  <body>
+  <body id="main">
     <div id="top-navigation">
       <span id="title">i'm right here :)</span>
-
-      <!-- maybe add <nav> and add :hover in css -->
       <div id="nav-buttons">
-        <a class="header-btn" onclick="trick()"> hello </a>
-        <a class="header-btn" onclick="trick()"> bello </a>
-        <a class="header-btn" onclick="trick()"> banana </a>
+        <a class="header-btn" onclick="trick('/hello/')"> hello </a>
+        <a class="header-btn" onclick="trick('/whaaaat/')"> bello </a>
+        <a class="header-btn" onclick="trick('/whaaaat/')"> banana </a>
       </div>
     </div>
 
-    <div id="content">
+    <div class="content">
       <h1>Why are <span class="underline" id="emphasis">YOU</span> here rn?</h1>
       <p id="youre_seen">I see you</p>
       <img
