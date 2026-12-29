@@ -99,6 +99,37 @@ a:active {
   color: #282828;
 }
 
+.real {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  min-height: 50vh;
+}
+
+.real-btn {
+  font-family: inherit;
+  font-size: 30px;
+  line-height: normal;
+  text-decoration: none;
+
+  border: none;
+  background-color: pink;
+
+  padding: 6px 25px;
+  min-width: 220px;
+  text-align: center;
+  cursor: pointer;
+
+  box-shadow: 0 0 5px white;
+}
+
+.real-btn:link,
+.real-btn:visited {
+  color: black;
+}
+
 .header-btn,
 .back-btn {
   display: inline-flex;

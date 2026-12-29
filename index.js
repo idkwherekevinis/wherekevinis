@@ -30,3 +30,13 @@ function trick(destination = "/whaaaat/") {
     window.location.href = destination;
   }
 }
+
+function not_trick(destination = "/real/") {
+  count += 1;
+  if (count !== 5) {
+    flavor_text.innerText = flavor_text_potentials[count];
+  }
+  if (count === 5) {
+    window.location.href = destination;
+  }
+}
