@@ -340,3 +340,25 @@ a:active {
 #stats li {
   margin: 0;
 }
+
+.portal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+}
+
+.portal-btn:link,
+.portal-btn:visited {
+  padding: 12px 32px;
+  font-size: 40px;
+  color: black;
+  background-color: pink;
+  text-decoration: none;
+}
+
+.portal-btn:hover {
+  background-color: hotpink;
+}
